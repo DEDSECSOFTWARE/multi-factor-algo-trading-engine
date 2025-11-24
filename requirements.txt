@@ -1,0 +1,3 @@
+backtrader==1.9.78.123
+pytz==2024.1
+python-dateutil==2.9.0.post0
